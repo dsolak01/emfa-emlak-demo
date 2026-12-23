@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/emfa-emlak-demo/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/emfa-emlak-demo/_next/static/chunks/2-ue40fbvxqhl.js"
+6:I[22016,["$2","$5"],""]
+a:"/emfa-emlak-demo/_next/static/chunks/2v1u8svja30s8.js"
+b:"/emfa-emlak-demo/_next/static/chunks/09-31gmq2u0pt.js"
+c:I[33317,["$2","$a","$b"],"AppRoot"]
+12:"/emfa-emlak-demo/_next/static/chunks/3_sv33onaxno9.js"
+13:"/emfa-emlak-demo/_next/static/chunks/0vmd7a8ww_tgm.js"
+14:I[68598,["$2","$a","$b","$12","$13"],"Portfoy"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:I[27201,["$2"],"IconMark"]
+:HL["/emfa-emlak-demo/_next/static/chunks/2o9y0eqpdub_x.css","style"]
+8:X
+10:X
+10:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L14",null,{}],[["$","script","script-0",{"src":"/emfa-emlak-demo/_next/static/chunks/3_sv33onaxno9.js","async":true}],["$","script","script-1",{"src":"/emfa-emlak-demo/_next/static/chunks/0vmd7a8ww_tgm.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$8"}}]]
+e:[["children",{"s":"portfoy","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@f","v":"$10","s":"$8"},"c":"$Q11"}]]
+9:[["children",{"s":"(app)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/emfa-emlak-demo/_next/static/chunks/2v1u8svja30s8.js","async":true}],["$","script","script-1",{"src":"/emfa-emlak-demo/_next/static/chunks/09-31gmq2u0pt.js","async":true}]],["$","$Lc",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"landing","style":{"minHeight":"100dvh","display":"grid","placeItems":"center","textAlign":"center"},"children":["$","div",null,{"children":[["$","h1",null,{"children":"Sayfa bulunamadı"}],["$","p",null,{"children":"Aradığınız adres yok veya taşınmış."}],["$","p",null,{"children":["$","$L6",null,{"className":"btn gold","href":"/panel/","children":"Ana sayfaya dön"}]}]]}]}],[]]}]}]]}],"p":"$@d","v":null,"s":"$8"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/emfa-emlak-demo/_next/static/chunks/2o9y0eqpdub_x.css","precedence":"next"}],["$","script","script-0",{"src":"/emfa-emlak-demo/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"tr","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"landing","style":{"minHeight":"100dvh","display":"grid","placeItems":"center","textAlign":"center"},"children":["$","div",null,{"children":[["$","h1",null,{"children":"Sayfa bulunamadı"}],["$","p",null,{"children":"Aradığınız adres yok veya taşınmış."}],["$","p",null,{"children":["$","$L6",null,{"className":"btn gold","href":"/panel/","children":"Ana sayfaya dön"}]}]]}]}],[]]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#17191D"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Portföy Yönetimi | EMFA EMLAK"}],["$","meta","1",{"name":"description","content":"EMFA EMLAK Ofis Yönetim Sistemi. Gayrimenkulde yeni nesil yönetim."}],["$","meta","2",{"name":"application-name","content":"EMFA EMLAK"}],["$","link","3",{"rel":"manifest","href":"/emfa-emlak-demo/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","meta","5",{"name":"format-detection","content":"telephone=no"}],["$","meta","6",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"EMFA EMLAK"}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],["$","link","9",{"rel":"icon","href":"/emfa-emlak-demo/marka/07-emfa-favicon-32x32.png","sizes":"32x32"}],["$","link","10",{"rel":"icon","href":"/emfa-emlak-demo/marka/08-emfa-favicon-48x48.png","sizes":"48x48"}],["$","link","11",{"rel":"apple-touch-icon","href":"/emfa-emlak-demo/marka/12-emfa-apple-touch-icon-180x180.png"}],["$","$L1d","12",{}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$8"}},"u":"$@1f","b":"dwgEP2VuAwmHD8d19Ga4P"}
+17:null
+8:300
+1f:true
+8:C
+f:"$undefined"
+d:"$undefined"
+7:"$undefined"
+1e:"$undefined"
+18:"$undefined"

@@ -1,0 +1,12 @@
+{
+  "id": "/emfa-emlak-demo/", "name": "EMFA EMLAK", "short_name": "EMFA EMLAK", "description": "Gayrimenkul ofis yönetimi. Yerel demo; veriler yalnız bu cihazda tutulur.",
+  "lang": "tr", "dir": "ltr", "start_url": "/emfa-emlak-demo/panel/", "scope": "/emfa-emlak-demo/", "display": "standalone", "background_color": "#17191D", "theme_color": "#17191D", "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "/emfa-emlak-demo/marka/13-emfa-pwa-icon-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/emfa-emlak-demo/marka/14-emfa-pwa-icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/emfa-emlak-demo/marka/14-emfa-pwa-icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Portföyler", "url": "/emfa-emlak-demo/portfoy/" }, { "name": "Ajanda", "url": "/emfa-emlak-demo/ajanda/" }, { "name": "Tahsilat", "url": "/emfa-emlak-demo/tahsilat/" }
+  ]
+}
