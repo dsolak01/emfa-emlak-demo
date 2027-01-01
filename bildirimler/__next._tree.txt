@@ -1,5 +1,5 @@
-:HL["/emfa-emlak-demo/_next/static/chunks/3xzzp3ku7f70t.css","style"]
+:HL["/emfa-emlak-demo/_next/static/chunks/1wwiiqdrfvkm_.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"bildirimler","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(app)","h":96,"c":"$Q2"}]]
-0:{"b":"uIe6H_cqvXezYDd0ImZdb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"qtZmH3GIUvGbthUDpjk76","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
